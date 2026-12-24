@@ -102,4 +102,30 @@
 <footer><div class="shell footer"><div><strong>Triyom Paying Guest</strong><p>Nanpura · Adajan · Surat</p></div><a href="#home">Back to top ↑</a><small>© <span id="year">2026</span> Triyom Paying Guest</small></div></footer>
 <div class="quick-contact"><a class="quick-call" aria-label="Call Triyom" href="tel:+919427107124">☎ <span>Call</span></a><a class="quick-wa" href="https://wa.me/919427107124?text=Hi%2C%20I%20want%20to%20inquire%20about%20Triyom%20PG.">WhatsApp ↗</a></div>
 <dialog id="lightbox" aria-label="Photo preview"><button id="close-photo" aria-label="Close photo">×</button><img id="full-photo" alt=""><p id="photo-caption"></p></dialog>
+<!-- Google Ads Call & WhatsApp Conversion Tracking -->
+<script>
+document.addEventListener('click', function (event) {
+    const link = event.target.closest('a[href]');
+
+    if (!link || typeof gtag !== 'function') return;
+
+    const href = link.getAttribute('href').trim();
+
+    // Website Call Click
+    if (/^tel:/i.test(href)) {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18166593692/MTceCITB-dMdEJzxwNZD'
+        });
+    }
+
+    // Website WhatsApp Click
+    else if (
+        /^(https?:\/\/(wa\.me|((api|web|www)\.)?whatsapp\.com)([/?#]|$)|whatsapp:)/i.test(href)
+    ) {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18166593692/Fj9pCIHB-dMdEJzxwNZD'
+        });
+    }
+});
+</script>
 </body></html>
